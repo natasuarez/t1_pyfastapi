@@ -3,4 +3,5 @@ pydantic
 email-validator
 uvicorn 
 httpx
+python-dotenv
 pymongo
