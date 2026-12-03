@@ -95,6 +95,7 @@ Proyecto académico de desarrollo de software.
 
 - **Repositorio:** https://github.com/natasuarez/t1_pyfastapi
 - **Proyecto publicado:** https://natasuarez.github.io/t1_pyfastapi/
+- **Render**  https://t1-pyfastapi-1.onrender.com
 
 ---
 
